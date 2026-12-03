@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff4d00">
+  <title>Salmon’s Resilience</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="scroll.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#hero">Salmon’s Resilience</a>
+    <nav class="navigation" aria-label="Primary">
+      <a href="#intro">Intro</a>
+      <a href="#cycles">Cycles</a>
+      <span aria-disabled="true">Archives</span>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Menu"><img src="assets/resilience/menu.svg" alt=""></summary>
+      <nav aria-label="Menu">
+        <a href="#intro">Intro</a>
+        <a href="#cycles">Cycles</a>
+        <span aria-disabled="true">Archives</span>
+      </nav>
+    </details>
+  </header>
+
+  <main>
+    <section class="scene hero" id="hero" aria-labelledby="hero-title">
+      <h1 class="placed hero-title" id="hero-title" style="--x:568;--y:440;--size:250">salmon</h1>
+      <p class="placed hero-question" style="--x:393;--y:422;--size:24">what is the first thing when you think about</p>
+      <p class="placed hero-message" style="--x:625;--y:876;--size:32">you can think more instead of just a delicious sashimi</p>
+      <p class="placed hero-note" style="--x:779;--y:921;--size:24">salmons are more than just a delicacy</p>
+
+      <figure class="food food-maki" style="--angle:10.19deg;--period:8.4s;--phase:-1s;--delay:140ms">
+        <img class="placed" style="--x:209.19;--y:129.49;--w:175" src="assets/resilience/maki.png" alt="">
+        <figcaption class="placed" style="--x:237;--y:289;--size:24">maki roll?</figcaption>
+      </figure>
+      <figure class="food food-sushi" style="--angle:-20.13deg;--period:9.2s;--phase:-4s;--delay:230ms">
+        <img class="placed" style="--x:1567.24;--y:156.91;--w:354.322" src="assets/resilience/sushi.png" alt="">
+        <figcaption class="placed" style="--x:1744;--y:441;--size:24">sushi</figcaption>
+      </figure>
+      <figure class="food food-sashimi" style="--angle:-8.01deg;--period:8.9s;--phase:-5s;--delay:320ms">
+        <img class="placed" style="--x:107.04;--y:756.08;--w:229.531" src="assets/resilience/sashimi.png" alt="">
+        <figcaption class="placed" style="--x:197;--y:961;--size:24">sashimi?</figcaption>
+      </figure>
+      <figure class="food food-roll" style="--angle:-5.88deg;--period:8.1s;--phase:-2s;--delay:380ms">
+        <img class="placed" style="--x:1505.42;--y:780.19;--w:146.252" src="assets/resilience/salmon-roll.png" alt="">
+        <figcaption class="placed" style="--x:1554;--y:912;--size:24">salmon roll?</figcaption>
+      </figure>
+
+      <a class="placed scroll-cue" href="#intro" style="--x:918;--y:1029;--size:24">
+        Scroll <img src="assets/resilience/scroll.svg" alt="">
+      </a>
+    </section>
+
+    <section class="scene intro" id="intro" aria-labelledby="intro-title">
+      <div class="intro-content">
+        <h2 id="intro-title">
+          <span class="placed" style="--x:98;--y:206;--size:140">The snake</span>
+          <span class="placed" style="--x:98;--y:354;--size:140">river sockeye</span>
+          <span class="placed" style="--x:98;--y:502;--size:140"><strong>salmon</strong> is</span>
+          <strong class="placed" style="--x:101;--y:650;--size:140">endangered</strong>
+        </h2>
+        <img class="placed intro-art" style="--x:1080;--y:370;--w:806" src="assets/hero.png" alt="Colourful sockeye salmon illustration">
+        <p class="placed intro-copy" style="--x:1483;--y:794;--w:369;--size:20">Snake River sockeye salmon are endangered primarily because eight major hydroelectric dams along the Columbia and Snake rivers severely disrupt their 900-mile migration, alongside historical overfishing, habitat loss, and warming river temperatures.</p>
+      </div>
+    </section>
+
+    <section class="cycle-scroll" id="cycles" aria-labelledby="cycles-title">
+      <div class="scene cycle-scene">
+        <h2 class="placed cycles-title entrance" id="cycles-title" style="--x:45;--y:937;--w:485;--size:96">Life Cycles</h2>
+        <img class="placed cycle-path" style="--x:183;--y:520;--w:1802" src="assets/resilience/cycle-path.svg" alt="">
+        <ol class="stages">
+          <li class="stage eggs" data-start=".08" data-end=".24">
+            <h3 class="placed" style="--x:1684;--y:621;--size:36">Eggs</h3>
+            <img class="placed stage-art" style="--x:1624;--y:736;--w:199" src="assets/resilience/roe.png" alt="A cluster of orange salmon eggs">
+            <p class="placed" style="--x:1308;--y:909;--w:230;--size:15">Salmon begin life as eggs hidden in freshwater gravel.</p>
+          </li>
+          <li class="stage hatchling" data-start=".26" data-end=".42">
+            <h3 class="placed" style="--x:1296;--y:230;--size:36">Alevin</h3>
+            <img class="placed stage-art" style="--x:1265;--y:396;--w:214" src="assets/resilience/hatchling.png" alt="Newly hatched salmon with an attached yolk sac">
+            <p class="placed" style="--x:1121;--y:574;--w:217;--size:15">Newly hatched salmon feed on their attached yolk sacs.</p>
+          </li>
+          <li class="stage juvenile" data-start=".56" data-end=".71">
+            <h3 class="placed" style="--x:653;--y:229;--size:36">Juvenile/Parr</h3>
+            <img class="placed stage-art" style="--x:619;--y:352;--w:342" src="assets/resilience/parr.png" alt="Side view of a juvenile salmon">
+            <p class="placed" style="--x:633;--y:574;--w:276;--size:15">Young salmon grow in freshwater, feeding and avoiding predators.</p>
+          </li>
+          <li class="stage adult" data-start=".83" data-end=".98">
+            <h3 class="placed" style="--x:89;--y:229;--size:36">Ocean Adult</h3>
+            <img class="placed stage-art" style="--x:10;--y:271;--w:497" src="assets/hero.png" alt="Illustration of an adult sockeye salmon">
+            <p class="placed" style="--x:58;--y:574;--w:276;--size:15">Salmon migrate to the ocean, where they feed and grow into adults.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

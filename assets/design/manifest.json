@@ -1,0 +1,146 @@
+[
+  {
+    "file": "e3eaf30278dc6cb0.png",
+    "names": [
+      "imgRectangle18",
+      "imgRectangle18",
+      "imgRectangle18",
+      "imgRectangle18",
+      "imgRectangle19",
+      "imgRectangle18",
+      "imgRectangle18"
+    ],
+    "contexts": [
+      "cycles-1.txt",
+      "cycles-3.txt",
+      "cycles-4.txt",
+      "footer.txt",
+      "hero-context-0.txt",
+      "intro.txt",
+      "species-1.txt"
+    ]
+  },
+  {
+    "file": "9c0507f143e6c858.png",
+    "names": [
+      "imgChatGptImageDec32026015012Pm1"
+    ],
+    "contexts": [
+      "cycles-1.txt"
+    ]
+  },
+  {
+    "file": "661b95f6a916af9f.png",
+    "names": [
+      "imgChatGptImageDec32026014515Pm1"
+    ],
+    "contexts": [
+      "cycles-3.txt"
+    ]
+  },
+  {
+    "file": "171f32be2c523577.png",
+    "names": [
+      "imgVividTexturedSockeyeSalmonCutout3",
+      "imgVividTexturedSockeyeSalmonCutout1",
+      "imgVividTexturedSockeyeSalmonCutout2"
+    ],
+    "contexts": [
+      "cycles-4.txt",
+      "intro.txt",
+      "species-1.txt"
+    ]
+  },
+  {
+    "file": "a0407c80489e16fb.svg",
+    "names": [
+      "imgFrame",
+      "imgFrame"
+    ],
+    "contexts": [
+      "footer.txt",
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "81bfc2cdd1fc2734.png",
+    "names": [
+      "imgSockeyeSalmon42"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "1d99d55e4ef00943.png",
+    "names": [
+      "imgSockeyeSalmon32"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "22af08ea625fa298.png",
+    "names": [
+      "imgSockeyeSalmon14"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "76fccd1d69b7ea3c.png",
+    "names": [
+      "imgSockeyeSalmon23"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "f75aadec4c8a068c.png",
+    "names": [
+      "imgRectangle18"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "7df5e39b9285e8ca.svg",
+    "names": [
+      "imgSockeyeSalmon41"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "b35136eb87a1292c.svg",
+    "names": [
+      "imgSockeyeSalmon31"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "2928822c98c9de16.svg",
+    "names": [
+      "imgSockeyeSalmon13"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  },
+  {
+    "file": "f2035ebbb9737fe1.svg",
+    "names": [
+      "imgSockeyeSalmon22"
+    ],
+    "contexts": [
+      "hero-context-0.txt"
+    ]
+  }
+]

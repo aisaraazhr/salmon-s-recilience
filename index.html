@@ -1,101 +1,72 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ff4d00">
-  <title>Salmon’s Resilience</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="scroll.js" defer></script>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#c8c8c8"><meta name="description" content="Follow the world of sockeye salmon through original oil-pastel art, their life cycle and an interactive journey home.">
+ <title>Salmon’s Resilience — The Way Home</title>
+ <link rel="preload" href="assets/resilience/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="style.css"><script src="scroll.js" defer></script>
 </head>
 <body>
-  <header class="header">
-    <a class="brand" href="#hero">Salmon’s Resilience</a>
-    <nav class="navigation" aria-label="Primary">
-      <a href="#intro">Intro</a>
-      <a href="#cycles">Cycles</a>
-      <span aria-disabled="true">Archives</span>
-    </nav>
-    <details class="menu">
-      <summary aria-label="Menu"><img src="assets/resilience/menu.svg" alt=""></summary>
-      <nav aria-label="Menu">
-        <a href="#intro">Intro</a>
-        <a href="#cycles">Cycles</a>
-        <span aria-disabled="true">Archives</span>
-      </nav>
-    </details>
-  </header>
-
-  <main>
-    <section class="scene hero" id="hero" aria-labelledby="hero-title">
-      <h1 class="placed hero-title" id="hero-title" style="--x:568;--y:440;--size:250">salmon</h1>
-      <p class="placed hero-question" style="--x:393;--y:422;--size:24">what is the first thing when you think about</p>
-      <p class="placed hero-message" style="--x:625;--y:876;--size:32">you can think more instead of just a delicious sashimi</p>
-      <p class="placed hero-note" style="--x:779;--y:921;--size:24">salmons are more than just a delicacy</p>
-
-      <figure class="food food-maki" style="--angle:10.19deg;--period:8.4s;--phase:-1s;--delay:140ms">
-        <img class="placed" style="--x:209.19;--y:129.49;--w:175" src="assets/resilience/maki.png" alt="">
-        <figcaption class="placed" style="--x:237;--y:289;--size:24">maki roll?</figcaption>
-      </figure>
-      <figure class="food food-sushi" style="--angle:-20.13deg;--period:9.2s;--phase:-4s;--delay:230ms">
-        <img class="placed" style="--x:1567.24;--y:156.91;--w:354.322" src="assets/resilience/sushi.png" alt="">
-        <figcaption class="placed" style="--x:1744;--y:441;--size:24">sushi</figcaption>
-      </figure>
-      <figure class="food food-sashimi" style="--angle:-8.01deg;--period:8.9s;--phase:-5s;--delay:320ms">
-        <img class="placed" style="--x:107.04;--y:756.08;--w:229.531" src="assets/resilience/sashimi.png" alt="">
-        <figcaption class="placed" style="--x:197;--y:961;--size:24">sashimi?</figcaption>
-      </figure>
-      <figure class="food food-roll" style="--angle:-5.88deg;--period:8.1s;--phase:-2s;--delay:380ms">
-        <img class="placed" style="--x:1505.42;--y:780.19;--w:146.252" src="assets/resilience/salmon-roll.png" alt="">
-        <figcaption class="placed" style="--x:1554;--y:912;--size:24">salmon roll?</figcaption>
-      </figure>
-
-      <a class="placed scroll-cue" href="#intro" style="--x:918;--y:1029;--size:24">
-        Scroll <img src="assets/resilience/scroll.svg" alt="">
-      </a>
-    </section>
-
-    <section class="scene intro" id="intro" aria-labelledby="intro-title">
-      <div class="intro-content">
-        <h2 id="intro-title">
-          <span class="placed" style="--x:98;--y:206;--size:140">The snake</span>
-          <span class="placed" style="--x:98;--y:354;--size:140">river sockeye</span>
-          <span class="placed" style="--x:98;--y:502;--size:140"><strong>salmon</strong> is</span>
-          <strong class="placed" style="--x:101;--y:650;--size:140">endangered</strong>
-        </h2>
-        <img class="placed intro-art" style="--x:1080;--y:370;--w:806" src="assets/hero.png" alt="Colourful sockeye salmon illustration">
-        <p class="placed intro-copy" style="--x:1483;--y:794;--w:369;--size:20">Snake River sockeye salmon are endangered primarily because eight major hydroelectric dams along the Columbia and Snake rivers severely disrupt their 900-mile migration, alongside historical overfishing, habitat loss, and warming river temperatures.</p>
-      </div>
-    </section>
-
-    <section class="cycle-scroll" id="cycles" aria-labelledby="cycles-title">
-      <div class="scene cycle-scene">
-        <h2 class="placed cycles-title entrance" id="cycles-title" style="--x:45;--y:937;--w:485;--size:96">Life Cycles</h2>
-        <img class="placed cycle-path" style="--x:183;--y:520;--w:1802" src="assets/resilience/cycle-path.svg" alt="">
-        <ol class="stages">
-          <li class="stage eggs" data-start=".08" data-end=".24">
-            <h3 class="placed" style="--x:1684;--y:621;--size:36">Eggs</h3>
-            <img class="placed stage-art" style="--x:1624;--y:736;--w:199" src="assets/resilience/roe.png" alt="A cluster of orange salmon eggs">
-            <p class="placed" style="--x:1308;--y:909;--w:230;--size:15">Salmon begin life as eggs hidden in freshwater gravel.</p>
-          </li>
-          <li class="stage hatchling" data-start=".26" data-end=".42">
-            <h3 class="placed" style="--x:1296;--y:230;--size:36">Alevin</h3>
-            <img class="placed stage-art" style="--x:1265;--y:396;--w:214" src="assets/resilience/hatchling.png" alt="Newly hatched salmon with an attached yolk sac">
-            <p class="placed" style="--x:1121;--y:574;--w:217;--size:15">Newly hatched salmon feed on their attached yolk sacs.</p>
-          </li>
-          <li class="stage juvenile" data-start=".56" data-end=".71">
-            <h3 class="placed" style="--x:653;--y:229;--size:36">Juvenile/Parr</h3>
-            <img class="placed stage-art" style="--x:619;--y:352;--w:342" src="assets/resilience/parr.png" alt="Side view of a juvenile salmon">
-            <p class="placed" style="--x:633;--y:574;--w:276;--size:15">Young salmon grow in freshwater, feeding and avoiding predators.</p>
-          </li>
-          <li class="stage adult" data-start=".83" data-end=".98">
-            <h3 class="placed" style="--x:89;--y:229;--size:36">Ocean Adult</h3>
-            <img class="placed stage-art" style="--x:10;--y:271;--w:497" src="assets/hero.png" alt="Illustration of an adult sockeye salmon">
-            <p class="placed" style="--x:58;--y:574;--w:276;--size:15">Salmon migrate to the ocean, where they feed and grow into adults.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-  </main>
-</body>
-</html>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><filter id="cutout-clean" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="1.4" intercept="-.15"/></feComponentTransfer></filter></defs></svg>
+<a class="skip-link" href="#archives">Skip to species information</a>
+<header class="header">
+ <a class="brand" href="#hero" aria-label="Salmon’s Resilience, back to top"><span class="brand-fish" aria-hidden="true"></span>Salmon’s Resilience</a>
+ <nav class="navigation" aria-label="Primary"><a href="#about" aria-current="location">About</a><a href="#cycles">Cycles</a><a href="#archives">Archives</a></nav>
+ <a class="game-link" href="#minigame">Minigame</a>
+ <details class="mobile-menu"><summary aria-label="Open navigation"><span></span><span></span></summary><nav aria-label="Mobile"><a href="#about">About</a><a href="#cycles">Cycles</a><a href="#archives">Archives</a><a href="#minigame">Minigame</a></nav></details>
+</header>
+<main>
+ <section class="opening" id="hero" aria-label="The resilience of salmon">
+  <div class="opening-stage">
+   <div class="hero-photos" id="hero-photos" aria-hidden="true"><img class="hero-photo one" src="assets/design/22af08ea625fa298.png" alt="" width="894" height="595"><img class="hero-photo two" src="assets/design/1d99d55e4ef00943.png" alt=""><img class="hero-photo three" src="assets/design/81bfc2cdd1fc2734.png" alt=""><img class="hero-photo four" src="assets/design/76fccd1d69b7ea3c.png" alt=""></div>
+   <span class="hero-side left">the resilience of</span><h1 class="salmon-word"><button class="hero-trigger" type="button" aria-label="Salmon — reveal photographs" aria-expanded="false" aria-controls="hero-photos">salmon</button></h1><span class="hero-side right">2026</span>
+   <div class="hero-bottom"><p>learn about the species</p><small>they are more than just a delicacy</small></div>
+   <a href="#about" class="scroll-cue">Scroll <img src="assets/design/a0407c80489e16fb.svg" alt=""></a>
+   <h2 class="intro-words" id="about" aria-label="The Snake River sockeye salmon is endangered"><span class="line">The snake</span><span class="line">river sockeye</span><span class="line">is</span><span class="line">endangered</span></h2>
+   <img class="intro-art" src="assets/design/171f32be2c523577.png" alt="Original red and green sockeye salmon oil-pastel illustration" width="1252" height="626">
+   <p class="intro-copy">Snake River sockeye salmon are endangered primarily because eight major hydroelectric dams along the Columbia and Snake rivers severely disrupt their 900-mile migration, alongside historical overfishing, habitat loss, and warming river temperatures.</p>
+  </div>
+ </section>
+ <section class="cycles" id="cycles" aria-label="Four stages of the sockeye life cycle">
+  <h2 class="sr-only">Life cycles</h2>
+  <div class="cycle-scene">
+   <article class="stage eggs active" aria-label="Stage one: eggs"><img class="stage-art" src="assets/design/9c0507f143e6c858.png" alt="A cluster of orange salmon eggs in oil pastel" width="1440" height="1080"><p>Sheltered in gravel, a new generation begins.</p><h3>Eggs</h3></article>
+   <article class="stage alevin" aria-label="Stage two: alevin"><img class="stage-art" src="assets/resilience/hatchling.png" alt="Newly hatched salmon with an orange yolk sac"><p>A tiny alevin carries a yolk sac that fuels its early growth.</p><h3>Alevin</h3></article>
+   <article class="stage juvenile" aria-label="Stage three: juvenile"><img class="stage-art" src="assets/design/661b95f6a916af9f.png" alt="Green and blue juvenile salmon with parr marks"><p>Young salmon grow and feed in freshwater before their journey to sea.</p><h3>Juvenile</h3></article>
+   <article class="stage adult" aria-label="Stage four: returning adult"><img class="stage-art" src="assets/design/171f32be2c523577.png" alt="A returning sockeye adult in red and green spawning colours" width="1252" height="626"><p>After time at sea, adults return to freshwater to spawn.</p><h3>Adult</h3></article>
+   <div class="cycle-count" aria-hidden="true"><span id="stage-number">01</span> / 04</div><p class="sr-only" id="stage-status" aria-live="polite">Eggs</p><canvas class="wave" aria-hidden="true"></canvas>
+  </div>
+ </section>
+ <section class="profiles" id="archives" aria-label="Species profile">
+  <nav class="profile-titles" aria-label="Species profile chapters"><h2><a href="#species">Salmon/ <span class="orange">Sockeye</span></a></h2><a href="#habitat" data-chapter="1">Habitat</a><a href="#pressure" data-chapter="2">Pressure</a><a href="#returning" data-chapter="3">Returning</a></nav>
+  <div class="profile-content">
+   <article class="profile-block" id="species" data-heading="Salmon / Sockeye">
+    <img class="profile-fish reveal" src="assets/design/171f32be2c523577.png" alt="Sockeye salmon drawn in oil pastel" width="1252" height="626"><p class="latin reveal">Oncorhynchus nerka / Salmonidae</p>
+    <div class="profile-bio reveal"><p>One of the smaller Pacific salmon species, with a life that connects rivers, lakes and the open sea.</p><dl class="profile-data"><div><dt>lifespan</dt><dd>3–7 years</dd></div><div><dt>adult length</dt><dd>46–79 cm</dd></div><div><dt>diet</dt><dd>Zooplankton, small crustaceans and fish</dd></div><div><dt>spawning</dt><dd>Summer or autumn; timing varies</dd></div></dl><p class="profile-description">They do not always look like this. At sea, sockeye are silver with a green-blue back. As spawning approaches, their bodies turn red and their heads become green. Males develop a hump and hooked jaws.</p></div>
+   </article>
+   <article class="profile-block habitat" id="habitat" data-heading="Habitat">
+    <p class="reveal">Sockeye live across the <span class="orange">North Pacific</span>, from western North America to northeastern Asia.</p>
+    <figure class="map-wrap reveal"><img src="assets/design/world-black.svg" alt="Black world map showing the land around the North Pacific Ocean" width="1200" height="600" loading="lazy"><figcaption>North Pacific geography / black land silhouette.<br>Geographic context, not an exact distribution boundary.</figcaption></figure>
+    <div class="habitat-details reveal">Alaska &amp; western North America · Russian Far East · northern Japan<p>Freshwater → ocean → freshwater.</p><p>Young sockeye grow in freshwater. Many move to sea to feed and mature, then return to freshwater to spawn. Some landlocked sockeye, known as kokanee, spend their entire lives in freshwater.</p></div>
+   </article>
+   <article class="profile-block pressure" id="pressure" data-heading="Pressure">
+    <p class="reveal">The way home is becoming harder. <span class="orange">Snake River sockeye are endangered.</span> Not every sockeye population shares that status.</p>
+    <div class="threat-copy reveal"><h3>Blocked routes</h3><p>Dams and other barriers can restrict access to the places salmon need to spawn.</p><h3>Damaged habitat</h3><p>Habitat loss and degradation reduce the freshwater places that support their survival.</p><h3>Changing climate</h3><p>Climate change adds pressure to an already vulnerable population.</p></div>
+    <p class="wide-context reveal">WIDER NORTH PACIFIC / A SHARED SEA<br>Research in British Columbia identifies pathogens and parasites from open-net salmon farms as a concern for wild salmon. Risk varies by location and population; this is separate from the Snake River threat summary above.</p>
+   </article>
+   <article class="profile-block returning" id="returning" data-heading="Returning">
+    <div class="reveal"><p>For Idaho’s sockeye, home can be more than</p><div class="distance">1,450<small>km</small></div><p>away from the ocean.</p></div>
+    <img class="return-photo reveal" src="assets/design/22af08ea625fa298.png" alt="A red sockeye salmon returning to freshwater" loading="lazy">
+    <p class="return-copy reveal">In 1992, just one sockeye — <strong>Lonesome Larry</strong> — returned to Redfish Lake. Conservation breeding and releases have helped preserve this population.<strong class="resilience-line">Resilience needs a river.</strong>Their endurance carries the story. Healthy habitat and connected rivers give that endurance a future.</p>
+   </article>
+  </div>
+ </section>
+ <section class="game-section" id="minigame" aria-label="Play Salmon: The Way Home">
+  <h2 class="sr-only">Salmon — The Way Home</h2><div class="game-shell"><iframe id="salmon-game" title="Salmon — The Way Home, Unity game" data-src="games/salmon/" allow="autoplay; fullscreen; gamepad" allowfullscreen hidden></iframe><div class="game-cover"><img src="assets/design/game-poster.png" alt="Salmon — The Way Home, a painted river landscape"><button type="button" class="game-launch">Play game</button></div></div>
+  <div class="game-tools"><p>Hold D / → to swim · Space to leap · Esc to pause<br>Touch controls available on mobile.</p><button type="button" id="game-fullscreen">Full screen ↗</button></div>
+ </section>
+</main>
+<footer class="footer"><h2 class="footer-title"><span>a way home</span><span class="orange">a future to protect</span></h2><div class="footer-bottom"><p class="footer-about">An educational project<br>exploring sockeye salmon<br>through oil-pastel art and play.</p><a class="back-top" href="#hero">Back to Top <img src="assets/design/a0407c80489e16fb.svg" alt=""></a><div class="sources"><h3>SOURCES</h3><ul class="sources"><li><a href="https://www.fisheries.noaa.gov/species/sockeye-salmon-protected" target="_blank" rel="noopener noreferrer">NOAA Fisheries</a></li><li><a href="https://www.adfg.alaska.gov/index.cfm?adfg=sockeyesalmon.main" target="_blank" rel="noopener noreferrer">Alaska Department of<br>Fish and Game</a></li><li><a href="https://idfg.idaho.gov/conservation/sockeye" target="_blank" rel="noopener noreferrer">Idaho Fish and Game.</a></li></ul></div></div></footer>
+<div class="cursor" aria-hidden="true"><div class="cursor-inner"></div></div>
+</body></html>

@@ -27,6 +27,6 @@ Music and effects start at 100% in the game settings. Browsers may suspend audio
 
 Build WebGL from the separate Unity project, then replace the contents of `games/salmon/` together. Keep `Build/` paths relative to the game page. The build uses Unity's decompression fallback for static hosting. Commit and push to `main`; the existing GitHub Pages branch publication updates the site.
 
-Preserve `embedded-audio.js` and its script tag before Unity's loader. The source repository's SalmonRiver WebGL template includes this integration. Embedded mode (`?embedded=1`) avoids stealing focus while the visitor scrolls.
+Preserve `embedded-audio.js`, `embedded-scroll.js` and their script tags before Unity's loader. The source repository's SalmonRiver WebGL template includes these integrations. Embedded mode (`?embedded=1`) avoids stealing focus and forwards wheel/trackpad scrolling to the website; standalone and fullscreen play retain their own canvas behaviour.
 
 Figma is the design source; code changes do not automatically modify Figma.

@@ -5,7 +5,7 @@
 @media(prefers-reduced-motion:reduce){.header{transition:none}}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
 .brand-fish{width:clamp(54px,4.6vw,92px);height:clamp(34px,3.2vw,62px);mask-size:145% auto}.brand{gap:8px}
-.cursor.fish .cursor-inner{width:clamp(220px,22vw,420px);height:clamp(150px,15vw,285px);mask-size:145% auto}
+.cursor.fish .cursor-inner{width:clamp(150px,15.5vw,290px);height:clamp(102px,10.6vw,198px);mask-size:145% auto}
 .cursor{filter:url(#fish-alpha)}.brand-fish{position:relative;background:none;mask:none;filter:url(#fish-alpha)}.brand-fish::before{content:"";position:absolute;inset:0;background:var(--orange);mask:url("assets/design/e3eaf30278dc6cb0.png") center/145% auto no-repeat}
 .cycles{height:760svh}.stage{background:var(--gray)}.stage.transition-layer{visibility:visible;opacity:1}.wave{z-index:4}
 .profiles{display:block;height:790svh;padding:0;isolation:isolate}.profile-stage{position:sticky;top:0;height:100svh;overflow:clip;display:grid;grid-template-columns:44% 48%;column-gap:6%;padding:0 2.14%;background:var(--gray)}

@@ -16,12 +16,17 @@ Serve this directory over HTTP (for example, `python -m http.server 8220`), then
 - `style.css`: original grey/orange palette, Inter Tight typography and responsive layouts.
 - `scroll.js`: hero hover, fish cursor, word transition, pixel waves, chapter states and game loading.
 - `assets/design/`: locally downloaded Figma assets; no temporary URLs at runtime.
-- `games/salmon/`: the existing WebGL build, embedded only after the visitor chooses Play.
+- `motion.css`: larger fish, inertial transitions and pinned profile chapters.
+- `games/salmon/`: WebGL game, loaded automatically when visitors approach its section.
 
 The homepage honours reduced-motion settings and provides tap interaction on touch devices. Its animation logic is original code inspired by the supplied motion references; no template source was copied.
+
+Music and effects start at 100% in the game settings. Browsers may suspend audio until a real click, tap or key press; a small Sound on control appears when needed. The site never changes system volume. Lenis is distributed locally under its included MIT licence in `assets/vendor/`.
 
 ## Update the game
 
 Build WebGL from the separate Unity project, then replace the contents of `games/salmon/` together. Keep `Build/` paths relative to the game page. The build uses Unity's decompression fallback for static hosting. Commit and push to `main`; the existing GitHub Pages branch publication updates the site.
+
+Preserve `embedded-audio.js` and its script tag before Unity's loader. The source repository's SalmonRiver WebGL template includes this integration. Embedded mode (`?embedded=1`) avoids stealing focus while the visitor scrolls.
 
 Figma is the design source; code changes do not automatically modify Figma.

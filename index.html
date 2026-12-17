@@ -5,9 +5,10 @@
  <meta name="theme-color" content="#c8c8c8"><meta name="description" content="Follow the world of sockeye salmon through original oil-pastel art, their life cycle and an interactive journey home.">
  <title>Salmon’s Resilience — The Way Home</title>
  <link rel="preload" href="assets/resilience/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
- <link rel="stylesheet" href="style.css"><script src="scroll.js" defer></script>
+ <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><script src="assets/vendor/lenis.min.js" defer></script><script src="scroll.js" defer></script>
 </head>
 <body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><filter id="fish-alpha" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="discrete" tableValues="0 0 0 0 1 1 1 1"/></feComponentTransfer></filter></defs></svg>
 <svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><filter id="cutout-clean" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="1.4" intercept="-.15"/></feComponentTransfer></filter></defs></svg>
 <a class="skip-link" href="#archives">Skip to species information</a>
 <header class="header">
@@ -38,7 +39,7 @@
    <div class="cycle-count" aria-hidden="true"><span id="stage-number">01</span> / 04</div><p class="sr-only" id="stage-status" aria-live="polite">Eggs</p><canvas class="wave" aria-hidden="true"></canvas>
   </div>
  </section>
- <section class="profiles" id="archives" aria-label="Species profile">
+ <section class="profiles" id="archives" aria-label="Species profile"><div class="profile-stage">
   <nav class="profile-titles" aria-label="Species profile chapters"><h2><a href="#species">Salmon/ <span class="orange">Sockeye</span></a></h2><a href="#habitat" data-chapter="1">Habitat</a><a href="#pressure" data-chapter="2">Pressure</a><a href="#returning" data-chapter="3">Returning</a></nav>
   <div class="profile-content">
    <article class="profile-block" id="species" data-heading="Salmon / Sockeye">
@@ -47,7 +48,7 @@
    </article>
    <article class="profile-block habitat" id="habitat" data-heading="Habitat">
     <p class="reveal">Sockeye live across the <span class="orange">North Pacific</span>, from western North America to northeastern Asia.</p>
-    <figure class="map-wrap reveal"><img src="assets/design/world-black.svg" alt="Black world map showing the land around the North Pacific Ocean" width="1200" height="600" loading="lazy"><figcaption>North Pacific geography / black land silhouette.<br>Geographic context, not an exact distribution boundary.</figcaption></figure>
+    <figure class="map-wrap reveal"><img src="assets/design/salmon-map.svg" alt="North Pacific habitat map supplied by the artist" width="1200" height="640" loading="lazy"><figcaption>North Pacific geography / black land silhouette.<br>Geographic context, not an exact distribution boundary.</figcaption></figure>
     <div class="habitat-details reveal">Alaska &amp; western North America · Russian Far East · northern Japan<p>Freshwater → ocean → freshwater.</p><p>Young sockeye grow in freshwater. Many move to sea to feed and mature, then return to freshwater to spawn. Some landlocked sockeye, known as kokanee, spend their entire lives in freshwater.</p></div>
    </article>
    <article class="profile-block pressure" id="pressure" data-heading="Pressure">
@@ -61,10 +62,10 @@
     <p class="return-copy reveal">In 1992, just one sockeye — <strong>Lonesome Larry</strong> — returned to Redfish Lake. Conservation breeding and releases have helped preserve this population.<strong class="resilience-line">Resilience needs a river.</strong>Their endurance carries the story. Healthy habitat and connected rivers give that endurance a future.</p>
    </article>
   </div>
- </section>
+ </div></section>
  <section class="game-section" id="minigame" aria-label="Play Salmon: The Way Home">
-  <h2 class="sr-only">Salmon — The Way Home</h2><div class="game-shell"><iframe id="salmon-game" title="Salmon — The Way Home, Unity game" data-src="games/salmon/" allow="autoplay; fullscreen; gamepad" allowfullscreen hidden></iframe><div class="game-cover"><img src="assets/design/game-poster.png" alt="Salmon — The Way Home, a painted river landscape"><button type="button" class="game-launch">Play game</button></div></div>
-  <div class="game-tools"><p>Hold D / → to swim · Space to leap · Esc to pause<br>Touch controls available on mobile.</p><button type="button" id="game-fullscreen">Full screen ↗</button></div>
+  <h2 class="sr-only">Salmon — The Way Home</h2><div class="game-shell"><iframe id="salmon-game" title="Salmon — The Way Home, Unity game" data-src="games/salmon/?embedded=1" allow="autoplay; fullscreen; gamepad" allowfullscreen hidden></iframe><div class="game-cover"><img src="assets/design/game-poster.png" alt="Salmon — The Way Home, a painted river landscape"><span class="game-loading" role="status">Loading the river…</span></div></div>
+  <div class="game-tools"><p>Hold D / → to swim · Space to leap · Esc to pause<br>Touch controls available on mobile.</p><div class="game-actions"><button type="button" class="sound-unlock" hidden>Sound on ♪</button><button type="button" id="game-fullscreen">Full screen ↗</button></div></div>
  </section>
 </main>
 <footer class="footer"><h2 class="footer-title"><span>a way home</span><span class="orange">a future to protect</span></h2><div class="footer-bottom"><p class="footer-about">An educational project<br>exploring sockeye salmon<br>through oil-pastel art and play.</p><a class="back-top" href="#hero">Back to Top <img src="assets/design/a0407c80489e16fb.svg" alt=""></a><div class="sources"><h3>SOURCES</h3><ul class="sources"><li><a href="https://www.fisheries.noaa.gov/species/sockeye-salmon-protected" target="_blank" rel="noopener noreferrer">NOAA Fisheries</a></li><li><a href="https://www.adfg.alaska.gov/index.cfm?adfg=sockeyesalmon.main" target="_blank" rel="noopener noreferrer">Alaska Department of<br>Fish and Game</a></li><li><a href="https://idfg.idaho.gov/conservation/sockeye" target="_blank" rel="noopener noreferrer">Idaho Fish and Game.</a></li></ul></div></div></footer>

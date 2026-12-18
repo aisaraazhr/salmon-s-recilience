@@ -30,3 +30,11 @@ Build WebGL from the separate Unity project, then replace the contents of `games
 Preserve `embedded-audio.js`, `embedded-scroll.js` and their script tags before Unity's loader. The source repository's SalmonRiver WebGL template includes these integrations. Embedded mode (`?embedded=1`) avoids stealing focus and forwards wheel/trackpad scrolling to the website; standalone and fullscreen play retain their own canvas behaviour.
 
 Figma is the design source; code changes do not automatically modify Figma.
+
+## Credits and assignment metadata
+
+Public attribution: `credits.html`. The source asset register and licence notes are in `CREDITS.md`. A compact copyright notice and credits link appear below the homepage footer. Some third-party photo authors/permissions remain unverified; the register explicitly identifies these rather than inventing attribution.
+
+The head includes a descriptive title, description, author, copyright notice, canonical URL, robots directives, Open Graph/Twitter image metadata and JSON-LD describing the website, page and embedded educational game. `sitemap.xml` lists the public documents. No search ranking or indexing result is guaranteed. SEO reference: [Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
+
+`thumbnail.jpg` sits beside `index.html`, sized 720×480 and below 500,000 bytes. It is a direct screenshot of the website’s original painted adult stage. The same absolute image URL is used for link previews.

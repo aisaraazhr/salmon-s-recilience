@@ -8,7 +8,7 @@ Original artwork, art direction and layout: **aisaraazhr**. Original artwork and
 | --- | --- | --- |
 | `assets/design/22af08ea625fa298.png` | Roland Hemmi / Design Pics | Visually matched to the photograph credited at [Pictorem](https://www.pictorem.com/50511/underwater-view-of-a-male-sockeye-salmon-in-power-creek-near-cordova-southcentral-alaska/) and [Posterazzi](https://www.posterazzi.com/underwater-view-of-a-male-sockeye-salmon-in-power-creek-near-cordova-southcentral-alaska-posterprint-item-vardpi12251732/). |
 | `assets/design/1d99d55e4ef00943.png` | Vasik Olga / Shutterstock | Visually matched to “A pair of bright-red sockeye salmon” in the [A–Z Animals gallery](https://a-z-animals.com/animals/sockeye-salmon/pictures/). |
-| `assets/design/81bfc2cdd1fc2734.png` | Original photographer unverified | Photo of two salmon circling above gravel, supplied in SALMON 2026 Figma. Do not assign a guessed photographer or open licence. |
+| `assets/design/81bfc2cdd1fc2734.png` | Jason Ching | Visually matched to “Sockeye spawn in Alaska's Bristol Bay”, credited © Jason Ching in [Wild Salmon Center — Sockeye Status Updated](https://wildsalmoncenter.org/2011/11/15/iucn-sockeye/). Source article supplied by the project creator. |
 | `assets/design/76fccd1d69b7ea3c.png` | Original photographer unverified | Square underwater side-view photograph, supplied in SALMON 2026 Figma. Do not assign a guessed photographer or open licence. |
 
 Attribution identifies a creator; it is not evidence that a stock-photo web-use licence has been purchased. No purchase receipt or permission document for these photographs was supplied. Existing images have been retained as requested, without a new licence claim.
@@ -32,5 +32,8 @@ Cue filenames supplied by the creator: 01_Music, 02_River_Ambience, 03_Splash, 0
 - [NOAA Fisheries — protected sockeye salmon](https://www.fisheries.noaa.gov/species/sockeye-salmon-protected)
 - [Alaska Department of Fish and Game — species profile](https://www.adfg.alaska.gov/index.cfm?adfg=sockeyesalmon.main)
 - [Idaho Fish and Game — sockeye conservation](https://idfg.idaho.gov/conservation/sockeye)
+- [A–Z Animals — sockeye species reference](https://a-z-animals.com/animals/sockeye-salmon/), supplied by the project creator.
+- [Wild Salmon Center — Sockeye Status Updated](https://wildsalmoncenter.org/2011/11/15/iucn-sockeye/), historical assessment update dated 15 November 2011; supplied by the project creator. Its historical percentages are not presented as a current assessment.
+- [National Wildlife Federation — Who Was Lonesome Larry?](https://blog.nwf.org/2020/09/who-was-lonesome-larry/), additional verification reference for the historical story. Its photograph, credited to Neil Ever Osborne / Save Our Wild Salmon, does **not** match the remaining square photograph; it is not used to assign that photograph's credit.
 
 Public credits are available at [credits.html](credits.html). No blanket open-source licence is applied to the mixed artwork/audio/photography collection.
